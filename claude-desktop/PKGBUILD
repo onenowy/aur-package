@@ -7,7 +7,7 @@
 # of that is reproduced here.
 
 pkgname=claude-desktop
-pkgver=19.39161.1
+pkgver=19.39161.4
 pkgrel=1
 pkgdesc="Official Claude AI desktop app from Anthropic — Chat, Cowork, and Claude Code"
 arch=('x86_64')
@@ -79,7 +79,7 @@ options=('!strip' '!debug')
 
 _baseurl="https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop"
 source=("${_baseurl}/${pkgname}_${pkgver}_amd64.deb")
-sha256sums=('fc80a4bbbdc1ad98290f1969619321b54faf19d309dbd1ec4996f17d528f464c')
+sha256sums=('ddd61c133cdafbc7b025a6ef030efe71c2fc99fb78bab394f346dba8a4a686a5')
 
 package() {
   # A .deb is an ar archive, which makepkg unpacks like any other source:
